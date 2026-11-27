@@ -2,6 +2,8 @@
 
 A website about dog breeds, written in Romanian. It has an alphabetical breed index with a page for every breed, a dog name generator and a contact form.
 
+![Home page](docs/screenshots/home.jpg)
+
 It was one of my first web projects (2023), built with HTML, CSS, jQuery and PHP with a MySQL database.
 
 ## Features
